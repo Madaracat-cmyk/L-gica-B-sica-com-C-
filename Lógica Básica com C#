@@ -1,0 +1,321 @@
+//Atividade 01
+Console.WriteLine("Qua é o seu nome ?");
+string nome = Console.ReadLine();
+Console.WriteLine($"Olá  {nome}, sua jornada de 100 horas no mundo de C# começou. Boa sorte!");
+
+//Atividade 02
+Console.WriteLine("Qual foi sua primeira pontuação?");
+int p1 = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("Qual foi sua segunda pontuação");
+int p2 = Convert.ToInt32(Console.ReadLine());
+
+int tol = p1 + p2;
+Console.WriteLine("O total do falor é " + tol);
+
+//Atividade 03
+int pre_uni = 10;
+Console.WriteLine("Olá cliente, vejo que quer comprar algumas poções, o nosso preço é R$" + pre_uni);
+Console.WriteLine("Quantas poções vc vai querer ?");
+int quantidade = Convert.ToInt32(Console.ReadLine());
+int total = pre_uni * quantidade;
+Console.WriteLine("O total da sua compra é " + total);
+
+//Atividade 04
+Console.WriteLine("Quantos mertros");
+int metros = Convert.ToInt32(Console.ReadLine());
+int pixels = 64 * metros;
+Console.WriteLine("A quantidade é :" + pixels + "pixels");
+
+//Atividade 05
+Console.WriteLine("Qual foi sua primeira partida");
+int xp_1 = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("Qual foi sua segunda partida");
+int xp_2 = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("Qual foi sua terceira partida");
+int xp_3 = Convert.ToInt32(Console.ReadLine());
+
+double media = (xp_1 + xp_2 + xp_3) / 3;
+Console.WriteLine("A media de Xp foi :" + media);
+
+
+//Atividade 06
+Console.WriteLine("Lendo a temperatura");
+Double c = Convert.ToDouble(Console.ReadLine());
+Double f = ((c * 1.8f) + 32f);
+Console.WriteLine(f);
+
+
+
+//Ativadade 07
+Console.WriteLine("Bem vindo a loja. Digite o id");
+int id = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("Skin antecessorra " + (id - 1));
+Console.WriteLine("Skin atual : " + id);
+Console.WriteLine("Skin sucessor :" + (id + 1));
+
+//Atividade 08
+Console.WriteLine("Qual é sua vida maxima");
+int vida_maxima = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("Quanta saude tem o personagem");
+int vida_atual = Convert.ToInt32(Console.ReadLine());
+int porcentagem;
+porcentagem = (vida_atual / vida_maxima) * 100;
+if (porcentagem < 20)
+{
+    Console.WriteLine("Sua vida está baixa");
+}
+else
+{
+    Console.WriteLine("Sua vida esta boa");
+}
+
+//Atividade 09
+Console.WriteLine("Qual sua idade ?");
+int verificacao = Convert.ToInt32(Console.ReadLine());
+if (verificacao >= 18)
+{
+    Console.WriteLine("Acesso autorizado");
+}
+else
+{
+    Console.WriteLine("Acesso negado");
+}
+
+//Atividade 10
+Console.WriteLine("Qual foi o total da primeira equipe");
+int time_1 = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("Qual foi o total da segunda equipe");
+int time_2 = Convert.ToInt32(Console.ReadLine());
+if (time_1 > time_2)
+{
+    Console.WriteLine("O primeiro time ganhou");
+}
+else if (time_2 > time_1)
+{
+    Console.WriteLine("O segundo time ganhou");
+}
+else
+{
+    Console.WriteLine("A partida acabou em empate");
+}
+//Atividade 11
+int id_guilda;
+Console.WriteLine("Qual seu Id");
+id_guilda = Convert.ToInt32(Console.ReadLine());
+if (id_guilda % 2 != 0)
+{
+    Console.WriteLine("Guerreiros da Noite");
+}
+else
+{
+    Console.WriteLine("Magos do Alvorecer");
+}
+
+//Atividade 12
+Console.WriteLine("--- 12. Validação de Cheat Code ---");
+Console.Write("Username: ");
+string user = Console.ReadLine();
+Console.Write("Password: ");
+string pass = Console.ReadLine();
+
+if (user == "godmode" && pass == "666")
+{
+    Console.WriteLine("Trapaça Ativada: Modo Imortal Habilitado");
+}
+else
+{
+    Console.WriteLine("Código Inválido");
+}
+
+//Atividade 13
+Console.WriteLine("--- 13. Peso do Inventário de Carga ---");
+Console.Write("Peso atual da mochila (kg): ");
+double peso = Convert.ToDouble(Console.ReadLine());
+
+if (peso > 50.0)
+{
+    Console.WriteLine("Aviso: Sobrecarga de peso detectada! O personagem não consegue correr.");
+}
+else
+{
+    Console.WriteLine("Peso dentro do limite. Você pode correr normalmente.");
+}
+
+//Atividde 14
+Console.WriteLine("--- 14. Ranking Competitivo por MMR ---");
+Console.Write("Digite sua pontuação de MMR: ");
+int mmr = Convert.ToInt32(Console.ReadLine());
+
+if (mmr < 1000)
+{
+    Console.WriteLine("Classificação: Rank Bronze");
+}
+else if (mmr >= 1000 && mmr <= 2000)
+{
+    Console.WriteLine("Classificação: Rank Prata");
+}
+else
+{
+    Console.WriteLine("Classificação: Rank Ouro");
+}
+//Atividade 15
+Console.WriteLine("--- 15. Spawner Sequencial de Inimigos ---");
+for (int i = 1; i <= 50; i++)
+{
+    Console.WriteLine($"Inimigo #{i} gerado.");
+}
+//Atividade 16
+Console.WriteLine("--- 16. Eventos de Rounds Pares ---");
+Console.WriteLine("O escudo do Boss será ativado nos seguintes rounds:");
+for (int i = 2; i <= 100; i += 2)
+{
+    Console.WriteLine($"Round {i}");
+}
+//Atividade 17
+Console.WriteLine("--- 17. Contagem Regressiva do Round ---");
+for (int i = 10; i >= 0; i--)
+{
+    Console.WriteLine(i);
+}
+Console.WriteLine("FIGHT! COMEÇOU O ROUND!");
+//Atividade 18
+Console.WriteLine("--- 18. Farm Semanal Acumulado ---");
+int totalMoedas = 0;
+
+for (int i = 1; i <= 7; i++)
+{
+    Console.Write($"Moedas farmadas no Dia {i}: ");
+    totalMoedas += Convert.ToInt32(Console.ReadLine());
+}
+Console.WriteLine($"\nMontante total arrecadado na semana: {totalMoedas} moedas.");
+
+//Atividade 19
+Console.WriteLine("--- 19. Multiplicador de Combo de Dano ---");
+Console.Write("Qual o dano base do ataque do herói? ");
+double danoBase = Convert.ToDouble(Console.ReadLine());
+
+for (int i = 1; i <= 10; i++)
+{
+    Console.WriteLine($"{i}x Acertos | Dano Total: {danoBase * i}");
+}
+
+//Atividade 20
+
+Console.WriteLine("--- 20. Quebrador de Baús (Tentativas) ---");
+string senha = "";
+
+while (senha != "ABRACADABRA")
+{
+    Console.Write("Tente adivinhar a palavra-chave do baú lendário: ");
+    senha = Console.ReadLine();
+
+    if (senha != "ABRACADABRA")
+    {
+        Console.WriteLine("Incorreto! O baú permanece trancado.\n");
+    }
+}
+Console.WriteLine("Baú destrancado! Você encontrou itens lendários!");
+
+//Ativiadade 21
+Console.WriteLine("--- 21. Dungeon Customizável ---");
+Console.Write("Quantas salas (N) a dungeon terá? ");
+int nSalas = Convert.ToInt32(Console.ReadLine());
+
+double somaDificuldade = 0;
+
+for (int i = 1; i <= nSalas; i++)
+{
+    Console.Write($"Dificuldade da Sala {i} (1 a 100): ");
+    somaDificuldade += Convert.ToDouble(Console.ReadLine());
+}
+
+double media_1 = somaDificuldade / nSalas;
+Console.WriteLine($"\nA média de dificuldade geral do mapa é: {media}");
+
+//Atividade 22
+
+Console.WriteLine("--- 22. Simulador de Drop Rate (Loot Box) ---");
+int lootComum = 0;
+int lootRaro = 0;
+
+for (int i = 1; i <= 10; i++)
+{
+    Console.Write($"Raridade da {i}ª caixa (0 a 100): ");
+    int raridade = Convert.ToInt32(Console.ReadLine());
+
+    if (raridade < 50)
+    {
+        lootComum++;
+    }
+    else
+    {
+        lootRaro++;
+    }
+}
+
+Console.WriteLine("\n--- Balanço do Inventário ---");
+Console.WriteLine($"Loot Comum: {lootComum}");
+Console.WriteLine($"Loot Raro: {lootRaro}");
+
+//Atividade 23
+Console.WriteLine("--- 23. Recorde Absoluto de Pontos (High Score) ---");
+int maiorPontuacao = 0;
+int pontuacaoAtual = -1;
+
+Console.WriteLine("Digite as pontuações dos jogadores. (Digite 0 para encerrar)");
+
+while (pontuacaoAtual != 0)
+{
+    Console.Write("Pontuação: ");
+    pontuacaoAtual = Convert.ToInt32(Console.ReadLine());
+
+    if (pontuacaoAtual > maiorPontuacao)
+    {
+        maiorPontuacao = pontuacaoAtual;
+    }
+}
+Console.WriteLine($"\nA Captação foi encerrada. Maior pontuação registrada: {maiorPontuacao}");
+//Atividade 24
+Console.WriteLine("--- 24. Gasto e Esvaziamento de Mana ---");
+int mana = 1000;
+
+while (mana > 0)
+{
+    Console.WriteLine($"Mana Atual: {mana}");
+    Console.Write("Quanto de mana o feitiço custou? ");
+    int gasto = Convert.ToInt32(Console.ReadLine());
+
+    mana -= gasto; // Subtrai a mana gasta do total
+}
+
+Console.WriteLine("\nMana Esgotada! Recarregue.");
+
+//Atividade 25
+Console.WriteLine("--- 25. Painel MVP (Most Valuable Player) ---");
+int totalAbatesCla = 0;
+int maiorNumeroAbates = -1;
+string nomeMVP = "";
+
+for (int i = 1; i <= 5; i++)
+{
+    Console.WriteLine($"\nJogador {i}:");
+    Console.Write("Nome: ");
+    string nome_2 = Console.ReadLine();
+
+    Console.Write("Número de Abates (Kills): ");
+    int abates = Convert.ToInt32(Console.ReadLine());
+
+    totalAbatesCla += abates;
+
+    // Verifica se o jogador atual é o que mais matou até agora
+    if (abates > maiorNumeroAbates)
+    {
+        maiorNumeroAbates = abates;
+        nomeMVP = nome;
+    }
+}
+
+Console.WriteLine("\n--- RELATÓRIO DO ROUND ---");
+Console.WriteLine($"Somatório de Abates do Clã: {totalAbatesCla} Kills");
+Console.WriteLine($"MVP da Rodada: {nomeMVP} com {maiorNumeroAbates} eliminações!");
+    
